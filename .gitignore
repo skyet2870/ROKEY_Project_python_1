@@ -1,0 +1,42 @@
+# 🔐 비밀/키/인증 관련
+*.pem
+*.ppk
+*.key
+*.cer
+*.crt
+*.p12
+*.keystore
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+.ssh/
+*.asc
+*.gpg
+service-account*.json
+*.env
+.env.*
+secrets*.json
+credentials*.json
+auth*.json
+token*.json
+
+# 🗄️ DB/캐시/로그
+*.sqlite*
+*.db
+*.log
+
+# 🐍 Python 기본
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.envrc
+
+# 🧰 편집기/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
