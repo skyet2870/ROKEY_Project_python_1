@@ -1,0 +1,8 @@
+PyQt5
+python-dotenv
+openai>=1.40.0
+opencv-python
+pytesseract
+Pillow
+boardgamegeek2
+requests

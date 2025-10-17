@@ -1,12 +1,12 @@
-from PyQt5.QtWidgets import QFileDialog
 import base64
+from PyQt5.QtWidgets import QFileDialog
 
-def get_image_file():
-    path, _ = QFileDialog.getOpenFileName(None, '이미지 선택', '', 'Images (*.png *.jpg *.jpeg)')
+def get_image_file(parent=None):
+    path, _ = QFileDialog.getOpenFileName(
+        parent, "이미지 선택", "", "Images (*.png *.jpg *.jpeg *.bmp *.gif)"
+    )
     return path
 
-
-def encode_image_to_base64(image_path):
-    with open(image_path, "rb") as image_file:
-        return base64.b64encode(image_file.read()).decode("utf-8")
-
+def encode_image_to_base64(path: str) -> str:
+    with open(path, "rb") as f:
+        return base64.b64encode(f.read()).decode("utf-8")
